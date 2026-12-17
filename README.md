@@ -1,3 +1,6 @@
+Remqrques:
+Supervised by Avetisyan Varazdat and Baghdasaryan Varuzhan
+
 # Solar Yard Intelligence
 
 Machine learning for solar and hydropower forecasting in Armenia.
