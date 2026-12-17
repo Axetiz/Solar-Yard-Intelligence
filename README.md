@@ -1,10 +1,30 @@
 # Solar Yard Intelligence
 
-Machine learning and energy modeling for Armenian solar and hydropower generation.
+Machine learning for solar and hydropower forecasting in Armenia.
 
-The monthly pipeline predicts reported generation in **MWh** per plant, cascade, or reporting group. It compares **K-Nearest Neighbors**, **Random Forest**, and **Gradient Boosting** with a seasonal baseline. Its 22 candidate features combine calendar information, released generation, and lagged weather. Backtesting refits in date order and selects models by validation MAE.
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Axetiz/Solar-Yard-Intelligence/blob/main/notebooks/Solar-Yard-Intelligence.ipynb)
+[![Live AWS app](https://img.shields.io/badge/Live%20AWS%20app-Solar%20Yard-187C70)](https://d3h3pafnyk7hau.cloudfront.net/)
 
-The project also includes a daily PV estimator, a five-year seasonal weather scenario model for solar planning, and a hydro calculation driven by turbine conditions and operating hours.
+![Monthly model pipeline from PSRC reports and weather, through 22 features and four estimators, to monthly energy forecasts.](docs/images/model-pipeline.png)
+
+## Models and outputs
+
+| Model | How it estimates monthly generation |
+|---|---|
+| **Seasonal baseline** | Uses the same month last year when its value is available, with a recent median as fallback. |
+| **K-Nearest Neighbors** | Uses a distance-weighted average of five similar historical months after scaling the features. |
+| **Random Forest** | Averages predictions from 60 regression trees to estimate monthly MWh. |
+| **Gradient Boosting** | Adds shallow trees sequentially with Huber loss to improve the fit. |
+
+The model fits on earlier, released observations and evaluates on later months. This solar fleet holdout shows where the benchmark beat the learned models.
+
+![Solar fleet holdout MAE in GWh per month: seasonal baseline 13.19, Gradient Boosting 14.92, KNN 15.82, and Random Forest 16.69.](docs/images/solar-model-comparison.png)
+
+The project also includes a daily PV estimator, a seasonal weather scenario model for longer-range solar planning, and a hydro calculation driven by turbine conditions and operating hours. Try the calculator and browse public data on the [live AWS site](https://d3h3pafnyk7hau.cloudfront.net/).
+
+## Run in Colab
+
+Open the [model walkthrough in Colab](https://colab.research.google.com/github/Axetiz/Solar-Yard-Intelligence/blob/main/notebooks/Solar-Yard-Intelligence.ipynb). Since the repository is private, authorize GitHub in Colab with an account that has repository access. Use **Code → Download ZIP** on this repository, then select the ZIP when the notebook's setup cell prompts for it. The [notebook is also available directly in this repository](notebooks/Solar-Yard-Intelligence.ipynb).
 
 ## Run the bundled example
 
