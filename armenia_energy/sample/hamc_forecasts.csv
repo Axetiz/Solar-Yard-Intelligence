@@ -1,0 +1,75 @@
+captured_at_utc,valid_date,region,daypart,temp_low_c,temp_high_c,humidity_pct,source_url
+2026-12-05T17:25:50+00:00,2026-12-05,Aragatsotn Foothill,Afternoon,0,4,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Aragatsotn Foothill,Night,-4,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Aragatsotn Mountainous,Afternoon,-4,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Aragatsotn Mountainous,Night,-9,-5,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Ararat Foothill,Afternoon,1,4,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Ararat Foothill,Night,-1,1,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Ararat Valley,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Ararat Valley,Night,0,2,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Armavir,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Armavir,Night,0,2,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Gegharkunik,Afternoon,-4,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Gegharkunik,Night,-8,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Kotayk Foothill,Afternoon,0,3,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Kotayk Foothill,Night,-3,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Kotayk Mountainous,Afternoon,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Kotayk Mountainous,Night,-8,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Lori,Afternoon,0,3,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Lori,Night,-6,-3,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Shirak,Afternoon,-4,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Shirak,Night,-10,-6,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Syunik Foothill,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Syunik Foothill,Night,-6,-3,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Syunik Mountainous,Afternoon,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Syunik Mountainous,Night,-7,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Syunik Valley,Afternoon,5,8,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Syunik Valley,Night,-2,1,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Tavush Foothill,Afternoon,0,3,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Tavush Foothill,Night,-6,-3,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Tavush Valley,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Tavush Valley,Night,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Vayots dzor Foothill,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Vayots dzor Foothill,Night,0,2,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Vayots dzor Mountainous,Afternoon,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Vayots dzor Mountainous,Night,-7,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Yerevan,Afternoon,2,4,100.0,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Yerevan,Evening,0,2,100.0,https://meteomonitoring.am/en/web
+2026-12-05T17:25:50+00:00,2026-12-05,Yerevan,Night,0,2,100.0,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Aragatsotn Foothill,Afternoon,0,4,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Aragatsotn Foothill,Night,-4,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Aragatsotn Mountainous,Afternoon,-4,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Aragatsotn Mountainous,Night,-9,-5,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Ararat Foothill,Afternoon,1,4,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Ararat Foothill,Night,-1,1,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Ararat Valley,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Ararat Valley,Night,0,2,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Armavir,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Armavir,Night,0,2,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Gegharkunik,Afternoon,-4,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Gegharkunik,Night,-8,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Kotayk Foothill,Afternoon,0,3,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Kotayk Foothill,Night,-3,-1,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Kotayk Mountainous,Afternoon,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Kotayk Mountainous,Night,-8,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Lori,Afternoon,0,3,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Lori,Night,-6,-3,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Shirak,Afternoon,-4,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Shirak,Night,-10,-6,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Syunik Foothill,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Syunik Foothill,Night,-6,-3,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Syunik Mountainous,Afternoon,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Syunik Mountainous,Night,-7,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Syunik Valley,Afternoon,5,8,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Syunik Valley,Night,-2,1,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Tavush Foothill,Afternoon,0,3,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Tavush Foothill,Night,-6,-3,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Tavush Valley,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Tavush Valley,Night,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Vayots dzor Foothill,Afternoon,2,5,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Vayots dzor Foothill,Night,0,2,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Vayots dzor Mountainous,Afternoon,-3,0,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Vayots dzor Mountainous,Night,-7,-4,,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Yerevan,Afternoon,2,4,100.0,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Yerevan,Evening,0,2,100.0,https://meteomonitoring.am/en/web
+2026-12-05T17:34:26.495053+00:00,2026-12-05,Yerevan,Night,0,2,100.0,https://meteomonitoring.am/en/web
