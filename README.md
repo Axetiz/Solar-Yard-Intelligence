@@ -5,7 +5,7 @@ Supervised by Avetisyan Varazdat and Baghdasaryan Varuzhan
 
 Machine learning for solar and hydropower forecasting in Armenia.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Axetiz/Solar-Yard-Intelligence/blob/main/notebooks/Solar-Yard-Intelligence.ipynb)
+[![Open in Colab]([https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Axetiz/Solar-Yard-Intelligence/blob/main/notebooks/Solar-Yard-Intelligence.ipynb](https://colab.research.google.com/drive/1HOBjmncOE4aRuBazYWKts3DRbyJ_0kr_?usp=sharing))
 [![Live AWS app](https://img.shields.io/badge/Live%20AWS%20app-Solar%20Yard-187C70)](https://d3h3pafnyk7hau.cloudfront.net/)
 
 ![Monthly model pipeline from PSRC reports and weather, through 22 features and four estimators, to monthly energy forecasts.](docs/images/model-pipeline.png)
