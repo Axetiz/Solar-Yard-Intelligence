@@ -24,7 +24,7 @@ The project also includes a daily PV estimator, a seasonal weather scenario mode
 
 ## Run in Colab
 
-Open the [model walkthrough in Colab](https://colab.research.google.com/github/Axetiz/Solar-Yard-Intelligence/blob/main/notebooks/Solar-Yard-Intelligence.ipynb). Since the repository is private, authorize GitHub in Colab with an account that has repository access. Use **Code → Download ZIP** on this repository, then select the ZIP when the notebook's setup cell prompts for it. The [notebook is also available directly in this repository](notebooks/Solar-Yard-Intelligence.ipynb).
+Open the [model walkthrough in Colab](https://colab.research.google.com/github/Axetiz/Solar-Yard-Intelligence/blob/main/notebooks/Solar-Yard-Intelligence.ipynb). Use **Code → Download ZIP** on this repository, then select the ZIP when the notebook's setup cell prompts for it. The [notebook is also available directly in this repository](notebooks/Solar-Yard-Intelligence.ipynb).
 
 ## Run the bundled example
 
